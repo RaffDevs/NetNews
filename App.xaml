@@ -1,0 +1,34 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:NetNews"
+             x:Class="NetNews.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            <FontImageSource 
+                x:Key="HomeIcon" 
+                FontFamily="FontAwesome" 
+                Glyph="&#xf015;"/>
+            <FontImageSource 
+                x:Key="HeadlinesIcon" 
+                FontFamily="FontAwesome" 
+                Glyph="&#xf70e;"/>
+            <FontImageSource 
+                x:Key="NewsIcon" 
+                FontFamily="FontAwesome" 
+                Glyph="&#xf1ea;"/>
+            <FontImageSource 
+                x:Key="SettingsIcon" 
+                FontFamily="FontAwesome" 
+                Glyph="&#xf013;"/>
+            <FontImageSource 
+                x:Key="AboutIcon" 
+                FontFamily="FontAwesome" 
+                Glyph="&#xf013;"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

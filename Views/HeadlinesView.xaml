@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:NetNews.ViewModels"
+             xmlns:models="clr-namespace:NetNews.Models"
+             xmlns:views="clr-namespace:NetNews.Views"
+             x:DataType="viewModels:HeadlinesViewModel"
+             x:Class="NetNews.Views.HeadlinesView"
+             x:Name="headlinesview"
+             Title="Home"
+             Padding="16">
+    <CollectionView
+        ItemsSource="{Binding CurrentNews.Articles}"
+        SelectionMode="Single"
+        SelectionChangedCommand="{Binding ItemSelectedCommand}"
+        SelectionChangedCommandParameter="{Binding SelectedItem, Source={RelativeSource Self}}">
+        <CollectionView.EmptyView>
+            <Label Text="Loading" HorizontalOptions="Center" VerticalOptions="Center"/>
+        </CollectionView.EmptyView>
+        <CollectionView.ItemTemplate>
+            <DataTemplate x:DataType="models:Article">
+                <ContentView Padding="8">
+                    <views:ArticleView />
+                </ContentView>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>
+</ContentPage>
