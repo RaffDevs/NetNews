@@ -20,7 +20,7 @@
         <CollectionView.ItemTemplate>
             <DataTemplate x:DataType="models:Article">
                 <ContentView Padding="8">
-                    <views:ArticleView />
+                    <views:ArticleView/>
                 </ContentView>
             </DataTemplate>
         </CollectionView.ItemTemplate>
