@@ -9,9 +9,10 @@ Aplicativo .NET MAUI para leitura de notícias, com abas para **Headlines**, **L
 
 ## Screenshots
 
-![Home 1](screenshots/first.png)
-
-![Home 2](screenshots/second.png)
+<p>
+  <img src="screenshots/first.png" width="360" />
+  <img src="screenshots/second.png" width="360" />
+</p>
 
 ## Requisitos
 - .NET MAUI
